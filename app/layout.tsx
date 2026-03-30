@@ -2,8 +2,8 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Prompt App",
-  description: "Simple AI-integrated web app",
+  title: "AI Prompt App (Bootstrap)",
+  description: "A simple, lightweight AI prompt interface built with React Bootstrap.",
 };
 
 export default function RootLayout({
